@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RenewSpark | Premium Refurbished Laptops</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            900: '#0c4a6e',
+                        },
+                        eco: { 500: '#10b981' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+        @keyframes slideInUp {
+            from { transform: translateY(100%); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+        .toast-enter { animation: slideInUp 0.3s ease-out forwards; }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-gray-50 antialiased selection:bg-brand-500 selection:text-white">
+
+<!-- Navigation -->
+<nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100 transition-all duration-300" id="navbar">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+            <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer" onclick="window.scrollTo(0,0)">
+                <div class="bg-brand-600 text-white p-1.5 rounded-lg">
+                    <i data-lucide="zap" class="w-6 h-6"></i>
+                </div>
+                <span class="font-bold text-2xl tracking-tight text-gray-900">Renew<span class="text-brand-600">Spark</span></span>
+            </div>
+
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#home" class="text-gray-600 hover:text-brand-600 font-medium transition-colors">Home</a>
+                <a href="#shop" class="text-gray-600 hover:text-brand-600 font-medium transition-colors">Shop Laptops</a>
+                <a href="#about" class="text-gray-600 hover:text-brand-600 font-medium transition-colors">About Us</a>
+                <a href="#contact" class="text-gray-600 hover:text-brand-600 font-medium transition-colors">Contact</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <button onclick="toggleCart()" class="relative p-2 text-gray-600 hover:text-brand-600 transition-colors group">
+                    <i data-lucide="shopping-cart" class="w-6 h-6"></i>
+                    <span id="cart-count" class="absolute top-0 right-0 inline-flex items-center justify-center px-2 py-1 text-xs font-bold leading-none text-white transform translate-x-1/4 -translate-y-1/4 bg-brand-600 rounded-full group-hover:scale-110 transition-transform">0</span>
+                </button>
+                <button id="mobile-menu-btn" class="md:hidden p-2 text-gray-600">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full shadow-lg">
+        <div class="px-4 pt-2 pb-6 space-y-1">
+            <a href="#home" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-600 hover:bg-gray-50 rounded-md mobile-link">Home</a>
+            <a href="#shop" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-600 hover:bg-gray-50 rounded-md mobile-link">Shop Laptops</a>
+            <a href="#about" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-600 hover:bg-gray-50 rounded-md mobile-link">About Us</a>
+            <a href="#contact" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-600 hover:bg-gray-50 rounded-md mobile-link">Contact</a>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="relative pt-28 pb-20 lg:pt-40 lg:pb-28 overflow-hidden">
+    <div class="absolute inset-0 z-0">
+        <div class="absolute inset-0 bg-gradient-to-br from-brand-50 to-white opacity-90"></div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-100 text-brand-600 text-sm font-semibold mb-6">
+                    <i data-lucide="award" class="w-4 h-4"></i>
+                    Quality You Can Trust
+                </div>
+                <h1 class="text-5xl lg:text-6xl font-extrabold text-gray-900 tracking-tight mb-6 leading-tight">
+                    Premium Tech.<br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-brand-400">Smart Prices.</span>
+                </h1>
+                <p class="text-lg text-gray-600 mb-8 max-w-2xl mx-auto lg:mx-0">
+                    Discover certified refurbished laptops. Rigorously tested, backed by warranty, and ready to spark your productivity.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                    <a href="#shop" class="inline-flex justify-center items-center gap-2 px-8 py-4 border border-transparent text-base font-medium rounded-xl text-white bg-brand-600 hover:bg-brand-700 shadow-lg shadow-brand-500/30 transition-all hover:-translate-y-1">
+                        Shop Collection <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="relative mx-auto w-full max-w-lg lg:max-w-none">
+                <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&q=80&w=1000" alt="Laptop" class="rounded-2xl shadow-2xl">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Shop Section -->
+<section id="shop" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Featured Deals</h2>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto">Hand-picked performance laptops at incredible value.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Product 1 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-xl transition-all group">
+                <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800" class="w-full aspect-video object-cover">
+                <div class="p-6">
+                    <h3 class="font-bold text-gray-900">MacBook Pro 14" M1 Pro</h3>
+                    <p class="text-xs text-gray-500 mb-4">16GB RAM • 512GB SSD</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-xl font-bold text-brand-600">$1,299</span>
+                        <div class="flex gap-2">
+                            <button onclick="shareProduct('MacBook Pro 14&quot; M1', '16GB RAM • 512GB SSD', '$1,299')" class="p-2 bg-gray-100 rounded-lg"><i data-lucide="share-2" class="w-4 h-4"></i></button>
+                            <button onclick="addToCart({name:'MacBook Pro 14&quot; M1', specs:'16GB RAM • 512GB SSD', price:'$1,299'})" class="p-2 bg-brand-600 text-white rounded-lg"><i data-lucide="plus" class="w-4 h-4"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 2 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-xl transition-all group">
+                <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?auto=format&fit=crop&w=800" class="w-full aspect-video object-cover">
+                <div class="p-6">
+                    <h3 class="font-bold text-gray-900">Dell XPS 13 (9310)</h3>
+                    <p class="text-xs text-gray-500 mb-4">Intel i7 • 16GB RAM • 512GB</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-xl font-bold text-brand-600">$849</span>
+                        <div class="flex gap-2">
+                            <button onclick="shareProduct('Dell XPS 13', 'i7 • 16GB RAM • 512GB', '$849')" class="p-2 bg-gray-100 rounded-lg"><i data-lucide="share-2" class="w-4 h-4"></i></button>
+                            <button onclick="addToCart({name:'Dell XPS 13', specs:'i7 • 16GB RAM • 512GB', price:'$849'})" class="p-2 bg-brand-600 text-white rounded-lg"><i data-lucide="plus" class="w-4 h-4"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 3 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-xl transition-all group">
+                <img src="https://images.unsplash.com/photo-1611078489935-0cb964de46d6?auto=format&fit=crop&w=800" class="w-full aspect-video object-cover">
+                <div class="p-6">
+                    <h3 class="font-bold text-gray-900">Lenovo ThinkPad X1</h3>
+                    <p class="text-xs text-gray-500 mb-4">Gen 9 • i5 • 16GB RAM</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-xl font-bold text-brand-600">$799</span>
+                        <div class="flex gap-2">
+                            <button onclick="shareProduct('ThinkPad X1', 'Gen 9 • 16GB RAM', '$799')" class="p-2 bg-gray-100 rounded-lg"><i data-lucide="share-2" class="w-4 h-4"></i></button>
+                            <button onclick="addToCart({name:'ThinkPad X1', specs:'Gen 9 • 16GB RAM', price:'$799'})" class="p-2 bg-brand-600 text-white rounded-lg"><i data-lucide="plus" class="w-4 h-4"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Product 4 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-xl transition-all group">
+                <img src="https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?auto=format&fit=crop&w=800" class="w-full aspect-video object-cover">
+                <div class="p-6">
+                    <h3 class="font-bold text-gray-900">HP Spectre x360</h3>
+                    <p class="text-xs text-gray-500 mb-4">Touch • i7 • 16GB • 1TB</p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-xl font-bold text-brand-600">$949</span>
+                        <div class="flex gap-2">
+                            <button onclick="shareProduct('HP Spectre x360', 'Touch • i7 • 1TB', '$949')" class="p-2 bg-gray-100 rounded-lg"><i data-lucide="share-2" class="w-4 h-4"></i></button>
+                            <button onclick="addToCart({name:'HP Spectre x360', specs:'Touch • i7 • 1TB', price:'$949'})" class="p-2 bg-brand-600 text-white rounded-lg"><i data-lucide="plus" class="w-4 h-4"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="mt-12 text-center text-gray-400 italic text-sm">More inventory arriving soon • Stay tuned</div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+        <h2 class="text-3xl font-bold mb-6">About RenewSpark</h2>
+        <p class="text-gray-600 max-w-3xl mx-auto leading-relaxed">We provide high-quality refurbished technology to help you save money and reduce electronic waste. Every device is tested to ensure it meets our strict standards before reaching your hands.</p>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer id="contact" class="bg-gray-900 text-gray-400 py-12">
+    <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div>
+            <h3 class="text-white font-bold text-xl mb-4">RenewSpark</h3>
+            <p>Sustainable, affordable, premium tech.</p>
+        </div>
+        <div>
+            <h4 class="text-white font-bold mb-4">Contact</h4>
+            <div class="flex flex-col gap-2">
+                <a href="tel:+18005550199" class="hover:text-white">Call: 1-800-555-0199</a>
+                <a href="https://wa.me/18005550199" class="hover:text-white">WhatsApp Support</a>
+                <a href="mailto:support@renewspark.com" class="hover:text-white">support@renewspark.com</a>
+            </div>
+        </div>
+        <div>
+            <h4 class="text-white font-bold mb-4">Follow Us</h4>
+            <div class="flex gap-4">
+                <a href="#" class="hover:text-white">Facebook</a>
+                <a href="#" class="hover:text-white">Instagram</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Cart Overlay -->
+<div id="cart-modal" class="fixed inset-0 z-[60] hidden">
+    <div class="absolute inset-0 bg-black/50" onclick="toggleCart()"></div>
+    <div id="cart-panel" class="absolute inset-y-0 right-0 max-w-md w-full bg-white shadow-2xl flex flex-col translate-x-full transition-transform duration-300">
+        <div class="p-6 border-b flex justify-between items-center">
+            <h2 class="text-xl font-bold">Your Cart</h2>
+            <button onclick="toggleCart()" class="p-2 bg-gray-100 rounded-full"><i data-lucide="x"></i></button>
+        </div>
+        <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
+            <p class="text-center text-gray-500">Your cart is empty.</p>
+        </div>
+        <div class="p-6 bg-gray-50">
+            <button onclick="orderViaWhatsApp()" class="w-full py-4 bg-[#25D366] text-white rounded-xl font-bold flex items-center justify-center gap-2">
+                <i data-lucide="message-circle"></i> Order via WhatsApp
+            </button>
+        </div>
+    </div>
+</div>
+
+<div id="toast-container" class="fixed bottom-5 right-5 z-[70] flex flex-col gap-2"></div>
+
+<script>
+    lucide.createIcons();
+    let cart = [];
+
+    function toggleCart() {
+        const modal = document.getElementById('cart-modal');
+        const panel = document.getElementById('cart-panel');
+        if(modal.classList.contains('hidden')) {
+            modal.classList.remove('hidden');
+            setTimeout(() => panel.classList.remove('translate-x-full'), 10);
+            renderCart();
+        } else {
+            panel.classList.add('translate-x-full');
+            setTimeout(() => modal.classList.add('hidden'), 300);
+        }
+    }
+
+    function addToCart(p) {
+        cart.push(p);
+        document.getElementById('cart-count').textContent = cart.length;
+        showToast(`Added ${p.name}`);
+    }
+
+    function removeFromCart(i) {
+        cart.splice(i, 1);
+        document.getElementById('cart-count').textContent = cart.length;
+        renderCart();
+    }
+
+    function renderCart() {
+        const container = document.getElementById('cart-items-container');
+        if (cart.length === 0) {
+            container.innerHTML = '<p class="text-center text-gray-500">Your cart is empty.</p>';
+            return;
+        }
+        container.innerHTML = cart.map((item, i) => `
+            <div class="flex justify-between items-center p-4 bg-white border rounded-xl">
+                <div>
+                    <p class="font-bold text-sm">${item.name}</p>
+                    <p class="text-xs text-gray-500">${item.specs}</p>
+                    <p class="text-brand-600 font-bold">${item.price}</p>
+                </div>
+                <button onclick="removeFromCart(${i})" class="text-red-500 p-2"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
+            </div>
+        `).join('');
+        lucide.createIcons();
+    }
+
+    function orderViaWhatsApp() {
+        if (cart.length === 0) return showToast("Cart is empty");
+        let msg = "Hi RenewSpark! I'm interested in:%0A" + cart.map((item, i) => `${i+1}. *${item.name}* (${item.price})`).join('%0A');
+        window.open(`https://wa.me/18005550199?text=${msg}`, '_blank');
+    }
+
+    async function shareProduct(n, s, p) {
+        const text = `Check out this ${n} at RenewSpark! ${s} for only ${p}.`;
+        if (navigator.share) {
+            navigator.share({ title: 'RenewSpark Deal', text: text, url: window.location.href });
+        } else {
+            navigator.clipboard.writeText(text + " " + window.location.href);
+            showToast("Link copied to clipboard!");
+        }
+    }
+
+    function showToast(msg) {
+        const container = document.getElementById('toast-container');
+        const toast = document.createElement('div');
+        toast.className = 'bg-white shadow-lg border-l-4 border-brand-500 p-4 rounded text-sm font-medium toast-enter';
+        toast.textContent = msg;
+        container.appendChild(toast);
+        setTimeout(() => toast.remove(), 3000);
+    }
+
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    menuBtn.onclick = () => menu.classList.toggle('hidden');
+</script>
+</body>
+</html>
